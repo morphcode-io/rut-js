@@ -2,12 +2,18 @@
   "name": "@morphcode/rut",
   "version": "1.0.0",
   "description": "Simple and efficient RUT (Chilean ID) validation and formatting library.",
-  "main": "index.js",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
   "exports": {
     ".": {
+      "types": "./dist/index.d.ts",
       "import": "./dist/index.js",
-      "require": "./dist/index.cjs",
-      "types": "./dist/index.d.ts"
+      "require": "./dist/index.cjs"
     }
   },
   "scripts": {
@@ -22,9 +28,17 @@
     "typecheck": "tsc --noEmit",
     "prepublishOnly": "npm run typecheck && npm run test && npm run build"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": [
+    "rut",
+    "cl-rut",
+    "chile",
+    "rut-validator",
+    "rut-format",
+    "check-rut",
+    "cl"
+  ],
+  "author": "Anibal Laura",
+  "license": "MIT",
   "type": "module",
   "devDependencies": {
     "@types/node": "^25.9.0",
