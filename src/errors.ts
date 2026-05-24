@@ -1,13 +1,13 @@
 export class InvalidRUTError extends Error {
   constructor(input: unknown) {
-    super(`"${String(input)}" no es un RUT válido`);
+    super(`"${String(input)}" its not a valid RUT`);
     this.name = 'InvalidRUTError';
   }
 }
 
 export class EmptyRUTError extends Error {
   constructor() {
-    super('El RUT no puede estar vacío');
+    super('The RUT cannot be empty');
     this.name = 'EmptyRUTError';
   }
 }
