@@ -9,6 +9,11 @@
     "README.md",
     "LICENSE"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/morphcode-io/rut-js.git"
+  },
+  "homepage": "https://github.com/morphcode-io/rut-js#readme",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
